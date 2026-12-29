@@ -16,13 +16,15 @@ Feel free to contribute to this list by adding links you've found helpful. Submi
 
 ### SQL & Databases  
 - [SQL](https://www.w3schools.com/sql/) – Structured Query Language
+- [SQL Tutorial](https://www.tutorialgateway.org/sql/) - Complete Microsoft SQL Server tutorial. 
 - [PostgreSQL](https://www.postgresql.org/) – Open-source relational database  
 - [BigQuery](https://cloud.google.com/bigquery) – Google’s serverless data warehouse  
 - [MySQL](https://www.mysql.com/) – Popular relational database  
 
 ### Data Visualization  
 - [Tableau](https://www.tableau.com/) – Popular BI tool for dashboards  
-- [Power BI](https://powerbi.microsoft.com/) – Microsoft’s BI and reporting tool  
+- [Power BI](https://powerbi.microsoft.com/) – Microsoft’s BI and reporting tool
+- [Power BI Tutorial](https://www.tutorialgateway.org/power-bi-tutorial/) - Power BI Resource
 - [Looker](https://looker.com/) – Data exploration and analytics  
 
 ### Programming Languages
